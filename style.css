@@ -1,0 +1,380 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    position: fixed;
+    margin-top: -90px;
+    gap: 30px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    max-width: 1200px;
+    width: 100%;
+}
+
+.nav-list {
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin-left: 90px;
+}
+
+.logo span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: blue;
+    color: #fff;
+}
+
+.logo {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    color: black;
+    font-family: 'Mulish', sans-serif;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: gray;
+    font-family: 'Mulish', sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    transition: all 0.3s ease-in-out;
+}
+
+.nav-link:hover {
+    color: black;
+}
+
+.nav-link:focus {
+    color: black;
+    outline: 2px solid rgb(19, 160, 241);
+    outline-offset: 10px;
+    border-radius: 4px;
+}
+
+.nav-link:focus-visible {
+    color: black;
+    outline: 2px solid rgb(19, 160, 241);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.content {
+    display: flex;
+    align-items: center;
+    margin-top: clamp(40px, 8vw, 90px);
+    gap: 60px;
+    justify-content: center;
+}
+
+.content-text {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-family: 'Mulish', sans-serif;
+}
+
+.content-text h1 {
+    max-width: 500px;
+    font-size: 48px;
+    line-height: 1.2;
+}
+
+.content-text p {
+    color: gray;
+    max-width: 350px;
+    width: 100%;
+}
+
+.content-text button {
+    font-weight: bold;
+    color: #fff;
+    background-color: rgb(19, 160, 241);
+    width: 200px;
+    height: 40px;
+    border: 1px solid rgb(19, 160, 241);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.content-text button:hover {
+    background-color: rgb(11, 130, 200);
+    border-color: rgb(11, 130, 200);
+    transform: translateY(-2px);
+}
+
+.content-img img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    display: block;
+}
+
+.content-section {
+    text-align: center;
+    margin-top: clamp(30px, 4vw, 60px);
+    font-family: 'Mulish', sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.content-section h1 {
+    font-weight: bold;
+}
+
+.content-section p {
+    color: gray;
+    width: 100%;
+}
+
+.cards {
+    margin-top: clamp(40px, 4vw, 60px);
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.card-one {
+    display: flex;
+    gap: 50px;
+
+}
+
+.card-two {
+    display: flex;
+    gap: 50px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-family: 'Mulish', sans-serif;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    width: 450px;
+    height: 330px;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.4s ease-in-out;
+    cursor: pointer;
+}
+
+.card img {
+    width: 120px;
+    height: 120px;
+}
+
+.card h1 {
+    font-weight: normal;
+}
+
+.card p {
+    color: gray;
+}
+
+.card:hover {
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+#apps {
+    margin-top: clamp(40px, 4vw, 60px);
+}
+
+.apps-btn {
+    text-align: center;
+}
+
+#apps button {
+    background-color: #fff;
+    width: 200px;
+    height: 40px;
+    border: 1px solid blue;
+    color: blue;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: 'Mulish', sans-serif;
+    font-weight: bold;
+    transition: all 0.3s ease-in-out;
+
+}
+
+#apps button:hover {
+    color: #fff;
+    background-color: blue;
+}
+
+.apps-content {
+    margin-top: clamp(30px, 3vw, 40px);
+    display: flex;
+    flex-direction: column;
+    margin-bottom: clamp(40px, 4vw, 60px);
+}
+
+.apps-one {
+    display: flex;
+    gap: 45px;
+    align-items: center;
+}
+
+
+.apps-content {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.section-about {
+    font-family: 'Mulish', sans-serif;
+    align-items: center;
+    justify-content: center;
+    width: 1000px;
+    height: 350px;
+    border-radius: 32px;
+    color: #fff;
+    margin-top: clamp(40px, 5vw, 60px);
+    background: #67C3F3;
+    background: linear-gradient(90deg, rgba(103, 195, 243, 1) 50%, rgba(90, 152, 242, 1) 100%);
+    margin: 0 auto;
+
+}
+
+.section-about img {
+    border: 5px solid #fff;
+    border-radius: 50%;
+}
+
+.head-about {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10rem;
+    margin-top: 40px;
+}
+
+.text-about p {
+    width: 360px;
+}
+
+.content-me {
+    margin-top: clamp(40px, 4vw, 60px);
+    font-family: 'Mulish';
+}
+
+.content-title {
+    text-align: center;
+}
+
+.cards-about {
+    display: flex;
+    margin-top: clamp(30px, 4vw, 50px);
+    gap: 40px;
+}
+
+.cardabout {
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    text-align: left;
+    box-shadow: rgba(0, 0, 0, 0.15) 1.95px 1.95px 2.6px;
+    border-radius: 12px;
+}
+
+.cardabout h1 {
+    font-size: 30px;
+}
+
+.cardabout p {
+    color: gray;
+}
+
+.cardabout button {
+    font-family: 'Mulish', sans-serif;
+    border: none;
+    background-color: transparent;
+    font-weight: bold;
+    color: blue;
+    align-self: flex-start;
+    cursor: pointer;
+}
+
+.footer-content {
+    margin-top: clamp(40px, 4vw, 50px);
+    background: #67C3F3;
+    background: radial-gradient(circle, rgba(103, 195, 243, 1) 50%, rgba(90, 152, 242, 1) 100%);
+    color: #fff;
+    font-family: 'Mulish', sans-serif;
+    display: flex;
+    align-items: center;
+}
+
+.logo-foot span {
+    color: blue;
+    background-color: #fff;
+    border-radius: 50%;
+    width: 40px;
+    height: 30px;
+    text-align: center;
+}
+
+a {
+    color: #fff;
+}
+
+.logo-foot {
+    font-weight: bold;
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+    align-items: center;
+}
+
+.text-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 20px;
+}
+
+.text-footer p {
+    width: 400px;
+}
+
+.nav-footer {
+    display: flex;
+    gap: 100px;
+}
